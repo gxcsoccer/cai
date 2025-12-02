@@ -1,17 +1,34 @@
 {
   "name": "cai",
-  "version": "0.1.0",
-  "description": "CLI tool for agentic code search without AST/RAG, using grep-like scanning and OpenAI summarization.",
+  "version": "0.2.0",
+  "description": "CAI (Code Agent Intelligence) - 基于 Agent 架构的智能代码搜索工具，支持多种搜索策略和 AI 摘要",
   "main": "cli.js",
   "bin": {
     "cai": "cli.js"
   },
   "scripts": {
-    "start": "node cli.js"
+    "start": "node cli.js",
+    "test": "node cli.js --help"
   },
+  "keywords": [
+    "code-search",
+    "agent",
+    "ai",
+    "openai",
+    "cli",
+    "developer-tools"
+  ],
+  "author": "",
+  "license": "MIT",
   "dependencies": {
     "minimist": "^1.2.8",
     "openai": "^4.6.1"
   },
-  "license": "MIT"
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": ""
+  }
 }
